@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voter Awareness - Your Voice Matters</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        /* Navbar Enhancements */
+        .navbar-brand {
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        /* Carousel Enhancements */
+        .carousel-item {
+            height: 600px;
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .carousel-caption {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 2rem;
+            border-radius: 10px;
+            bottom: 20%;
+        }
+
+        .slide-1 {
+            background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?q=80&w=1600&h=600&fit=crop');
+        }
+        .slide-2 {
+            background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1575320299292-2a628a50438a?q=80&w=1600&h=600&fit=crop');
+        }
+        .slide-3 {
+            background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1523482580672-f109ba8cb9be?q=80&w=1600&h=600&fit=crop');
+        }
+
+        /* Cards Enhancements */
+        .card {
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        /* Section Padding */
+        section {
+            padding: 80px 0;
+        }
+
+        .bg-light-blue {
+            background-color: #f1f8ff;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Dark Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                Vote<span class="text-primary">Now</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#importance">Importance</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+                <div class="d-flex">
+                    <a href="#register" class="btn btn-primary fw-semibold px-4 rounded-pill">Register</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Carousel Section -->
+    <header id="home">
+        <div id="voterCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#voterCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#voterCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#voterCarousel" data-bs-slide-to="2"></button>
+            </div>
+            
+            <div class="carousel-inner">
+                <!-- Slide 1 -->
+                <div class="carousel-item active slide-1">
+                    <div class="container h-100 d-flex align-items-center justify-content-center">
+                        <div class="carousel-caption d-none d-md-block text-center">
+                            <h2 class="display-4 fw-bold">Your Vote is Your Voice</h2>
+                            <p class="lead">Shape the future of your community and country. Every single vote makes a difference.</p>
+                            <a href="#importance" class="btn btn-light btn-lg rounded-pill mt-3 px-4 fw-semibold">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="carousel-item slide-2">
+                    <div class="container h-100 d-flex align-items-center justify-content-center">
+                        <div class="carousel-caption d-none d-md-block text-center">
+                            <h2 class="display-4 fw-bold">Democracy Relies on You</h2>
+                            <p class="lead">Stand up for what you believe in. Empower progressive change through the ballot box.</p>
+                            <a href="#register" class="btn btn-primary btn-lg rounded-pill mt-3 px-4 fw-semibold">Register Today</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="carousel-item slide-3">
+                    <div class="container h-100 d-flex align-items-center justify-content-center">
+                        <div class="carousel-caption d-none d-md-block text-center">
+                            <h2 class="display-4 fw-bold">Register & Be Ready</h2>
+                            <p class="lead">Elections are closer than you think. Check your registration status to make sure you're ready.</p>
+                            <a href="#about" class="btn btn-light btn-lg rounded-pill mt-3 px-4 fw-semibold">Why it Matters</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="carousel-control-prev" type="button" data-bs-target="#voterCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#voterCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Why Voting is Important Section (Grid Layout & Cards) -->
+    <section id="importance" class="bg-light-blue">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold display-6">Why Your Vote Is Important</h2>
+                <div class="mx-auto bg-primary mb-4" style="height: 4px; width: 60px; border-radius: 2px;"></div>
+                <p class="text-muted lead mx-auto" style="max-width: 700px;">
+                    Voting is not just a right; it is a duty that every eligible citizen must practice to safeguard their future. Here are top reasons to head to the polls.
+                </p>
+            </div>
+
+            <!-- Grid Layout using row and col-md-4 -->
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center p-4">
+                            <div class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3 p-3 shadow" style="width: 70px; height: 70px;">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-people-fill" viewBox="0 0 16 16">
+                                    <path d="M7 14s-1 0-1-1 1-4 5-4 5 3 5 4-1 1-1 1H7Zm4-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm-5.784 6A2.238 2.238 0 0 1 5 13c0-1.355.68-2.75 1.936-3.72A6.325 6.325 0 0 0 5 9c-4 0-5 3-5 4s1 1 1 1h4.216ZM4.5 8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z"/>
+                                </svg>
+                            </div>
+                            <h4 class="card-title fw-bold">Elections Have Consequences</h4>
+                            <p class="card-text text-muted text-start mt-3">You have the power to decide on the quality of life you want for yourself and future generations. Voting is your chance to stand up for the issues you care about like public transportation, minimum wage, or local schools.</p>
+                            <a href="#about" class="btn btn-outline-primary w-100 rounded-pill mt-2">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center p-4">
+                            <div class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3 p-3 shadow" style="width: 70px; height: 70px;">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-person-check-fill" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd" d="M15.854 5.146a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 0 1 .708-.708L12.5 7.793l2.646-2.647a.5.5 0 0 1 .708 0z"/>
+                                    <path d="M1 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1H1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/>
+                                </svg>
+                            </div>
+                            <h4 class="card-title fw-bold">It's Your Right</h4>
+                            <p class="card-text text-muted text-start mt-3">Generations before us fought tirelessly so that we might have a voice at the ballot box. Voting honors their sacrifices and ensures our democratic principles remain resilient and unshakeable.</p>
+                            <a href="#about" class="btn btn-outline-primary w-100 rounded-pill mt-2">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center p-4">
+                            <div class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3 p-3 shadow" style="width: 70px; height: 70px;">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-wallet2" viewBox="0 0 16 16">
+                                    <path d="M12.136.326A1.5 1.5 0 0 1 14 1.78V3h.5A1.5 1.5 0 0 1 16 4.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 0 13.5v-9a1.5 1.5 0 0 1 1.432-1.499L12.136.326zM5.562 3H13V1.78a.5.5 0 0 0-.621-.484L5.562 3zM1.5 4a.5.5 0 0 0-.5.5v9a.5.5 0 0 0 .5.5h13a.5.5 0 0 0 .5-.5v-9a.5.5 0 0 0-.5-.5h-13z"/>
+                                </svg>
+                            </div>
+                            <h4 class="card-title fw-bold">Impacts Your Money</h4>
+                            <p class="card-text text-muted text-start mt-3">Tax allocation, community funding, public services—these are determined by representatives you elect. Don't let someone else dictate how your tax dollars are spent without your input.</p>
+                            <a href="#about" class="btn btn-outline-primary w-100 rounded-pill mt-2">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Action Area -->
+    <footer id="contact" class="bg-dark text-white py-5 text-center mt-auto">
+        <div class="container">
+            <h3 class="fw-bold mb-3">Ready to Make A Difference?</h3>
+            <p class="mb-4">Check your voter registration status and find out where your polling station is located.</p>
+            <a href="#voterCarousel" class="btn btn-light btn-lg px-5 rounded-pill fw-semibold">Register Now</a>
+            <div class="mt-5 text-secondary">
+                <small>&copy; 2026 Voter Awareness Campaign. All rights reserved.</small>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
